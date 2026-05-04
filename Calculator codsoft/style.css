@@ -1,0 +1,47 @@
+body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+        
+        #main-container{
+            display: flex;
+            flex-direction: column;
+            width: 400px;
+            border: 1px solid rgb(rgba(206, 13, 13, 0.829), green, blue);
+            padding: 20px;
+            border-radius: 20px;
+            background-color: rgb(7, 7, 231);
+            gap: 10px;
+
+        }
+        input{
+            border: none;
+            outline: none;
+            padding: 10px;
+            font-size: 2rem;
+        }
+
+        #btn-container{
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+
+        }
+
+        #btn-container>*{
+
+            width: 80px;
+            padding: 20px;
+            font-size: 1.2rem;
+            background-color: rgb(15, 194, 167);
+            color: rgb(236, 228, 228);
+            border: none;
+            cursor: pointer;
+
+        }
